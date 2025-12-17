@@ -1,0 +1,316 @@
+.services_section {
+    padding: 15vh 0;
+    background: #0d0d0d;
+}
+
+.services_section .services_container {
+    width: 80%;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+.services_section .services_container .title_wrap {
+    padding: 0 0 6vh 11vw;
+    position: relative;
+}
+
+.services_section .services_container .title_wrap:after {
+    content: "";
+    position: absolute;
+    top: 1vh;
+    left: 0;
+    right: 15vw;
+    width: 88vh;
+    height: 29vh;
+    background: url('../../assets/images/three-whtlines.png');
+    background-size: 100%;
+    background-repeat: no-repeat;
+    z-index: 1;
+    right: 0;
+    margin: 0;
+}
+
+.services_section .services_container .title_wrap h4 {
+    color: #fff;
+    text-transform: uppercase;
+    text-align: right;
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    line-height: 45px;
+    letter-spacing: 0px;
+}
+
+.services_section .services_container .title_wrap h2 {
+    text-transform: uppercase;
+    font-family: 'Century Gothic';
+    font-weight: 600;
+    font-size: 5.2vw;
+    line-height: 5.2vw;
+    color: #fff;
+    position: relative;
+    z-index: 2;
+    text-align: right;
+
+}
+
+.services_section .services_container .title_wrap h2 span {
+    color: #46787f;
+    padding-left: 22vw;
+}
+
+.services_section .slide_items {
+    position: relative;
+}
+
+.services_section .slide_items:after {
+    position: absolute;
+    content: "";
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: #305a6096;
+    left: 0;
+    transition: all ease 0.5s;
+}
+
+.services_section .slide_items:hover:after {
+    background: transparent;
+}
+
+.services_section .slide_items p {
+    font-weight: 900;
+    text-align: left;
+    bottom: 0;
+    min-height: 22vh;
+    padding: 2vh;
+    text-shadow: -1px 1px 1px black;
+    -webkit-text-stroke: #000;
+    position: absolute;
+    z-index: 5;
+    font-size: 26px;
+    font-family: 'Century Gothic';
+    text-transform: uppercase;
+    line-height: 31px;
+    color: #fff;
+}
+
+.services_section .owl-nav {
+    position: relative;
+    top: -21vw;
+    margin-top: 10px;
+}
+
+
+.services_section .slick-arrow {
+    margin: 5px;
+    display: inline-block;
+    cursor: pointer;
+    border-radius: 3px;
+    background: #fff;
+    color: #000;
+    width: 6vh;
+    display: inline-block;
+    height: 6vh;
+    line-height: 4vh; 
+    font-family: system-ui;
+    border-radius: 100%;
+    overflow: hidden;
+    font-size: 0;
+    z-index: 99;
+}
+
+.services_section .slick-prev {
+    float: left;
+}
+
+.services_section .slick-next {
+    float: right;
+}
+
+.services_section .slick-prev:before {
+    content: '‹';
+    font-size: 3vw;
+    color: #000;
+    font-family: system-ui;
+    position: relative;
+    top: -8px;
+}
+.services_section .slick-next:before {
+    content: '›';
+    font-size: 3vw;
+    color: #000;
+    font-family: system-ui;
+    position: relative;
+    top: -8px;
+}
+.services_section .slick-slide {
+    padding: 0 15px;
+}
+
+/* ---------------- Responsive CSS ---------------- */
+
+/* Large tablets and small laptops */
+@media (max-width: 1200px) {
+  .services_section .services_container {
+    width: 90%;
+  }
+
+  .services_section .services_container .title_wrap h2 {
+    font-size: 6vw;
+    line-height: 6vw;
+  }
+
+  .services_section .services_container .title_wrap h4 {
+    font-size: 32px;
+    line-height: 38px;
+  }
+
+  .services_section .services_container .title_wrap:after {
+    width: 70vh;
+    height: 22vh;
+  }
+
+  .services_section .slide_items p {
+    font-size: 22px;
+    line-height: 28px;
+  }
+}
+
+/* Tablets (portrait) */
+@media (max-width: 992px) {
+  .services_section {
+    padding: 10vh 0;
+  }
+
+  .services_section .services_container {
+    width: 92%;
+  }
+
+  .services_section .services_container .title_wrap {
+    padding: 0 0 4vh 5vw;
+  }
+
+  .services_section .services_container .title_wrap h2 {
+    font-size: 7vw;
+    line-height: 7vw;
+    text-align: center;
+  }
+
+  .services_section .services_container .title_wrap h2 span {
+    padding-left: 0;
+    display: block;
+  }
+
+  .services_section .services_container .title_wrap h4 {
+    text-align: center;
+    font-size: 26px;
+  }
+
+  .services_section .services_container .title_wrap:after {
+    display: none;
+  }
+
+  .services_section .slide_items p {
+    font-size: 20px;
+    line-height: 26px;
+    min-height: 18vh;
+  }
+
+  .services_section .slick-arrow {
+    width: 5vh;
+    height: 5vh;
+  }
+
+  .services_section .slick-prev:before,
+  .services_section .slick-next:before {
+    font-size: 5vw;
+  }
+}
+
+/* Mobile (≤768px) */
+@media (max-width: 768px) {
+  .services_section {
+    padding: 8vh 0;
+  }
+
+  .services_section .services_container {
+    width: 94%;
+  }
+
+  .services_section .services_container .title_wrap {
+    padding: 0;
+    text-align: center;
+  }
+
+  .services_section .services_container .title_wrap h2 {
+    font-size: 8vw;
+    line-height: 8vw;
+  }
+
+  .services_section .services_container .title_wrap h4 {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 2vh;
+  }
+
+  .services_section .slide_items p {
+    font-size: 18px;
+    line-height: 24px;
+    min-height: 12vh;
+    padding: 1.5vh;
+  }
+
+  .services_section .slick-arrow {
+    width: 45px;
+    height: 45px;
+  }
+
+  .services_section .slick-prev:before,
+  .services_section .slick-next:before {
+    font-size: 24px;
+  }
+
+  .services_section .owl-nav {
+    top: -10vw;
+  }
+}
+
+/* Small Mobile (≤480px) */
+@media (max-width: 480px) {
+  .services_section {
+    padding: 6vh 0;
+  }
+
+  .services_section .services_container .title_wrap h2 {
+    font-size: 9vw;
+    line-height: 9vw;
+  }
+
+  .services_section .services_container .title_wrap h4 {
+    font-size: 20px;
+  }
+
+  .services_section .slide_items p {
+    font-size: 16px;
+    line-height: 22px;
+    min-height: auto;
+    padding: 1vh;
+  }
+
+  .services_section .slick-arrow {
+    width: 40px;
+    height: 40px;
+  }
+
+  .services_section .slick-prev:before,
+  .services_section .slick-next:before {
+    font-size: 22px;
+  }
+
+  .services_section .owl-nav {
+    top: -12vw;
+  }
+}

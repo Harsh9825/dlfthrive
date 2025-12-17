@@ -1,0 +1,144 @@
+.video_banner_section {
+    position: relative;
+}
+
+.video_banner_section .banner_video {
+    width: 100%;
+    height: 768px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+} 
+
+.video_banner_section .join_us_btn {
+    position: absolute;
+    bottom: 50px;
+    width: 100%;
+    text-align: center;
+}
+
+.join_us_btn a {
+    font-size: 24px;
+    padding: 16px 37px;
+    background: #FFF;
+    border-radius: 50px;
+    line-height: 13px;
+    font-weight: 600;
+}
+
+.wpb_wrapper{
+    position: relative;
+    z-index: 1
+}
+.dlfstrips.anmsmvs {
+    display: flex;
+    overflow: hidden;
+    margin: 0px 0;
+background: #000;
+}
+.dlfstrips.anmsmvs img {
+    animation: mainmarq 18s linear 0s infinite;
+    position: relative;
+    margin: auto 14vh;
+}
+
+@keyframes mainmarq {
+   0% { left: 0; }
+    50% {left: -50%;}
+  100% { left: -100%; }
+}
+
+
+/* =============================== */
+/* 📱 Responsive Video Banner CSS */
+/* =============================== */
+
+@media (max-width: 1200px) {
+  .video_banner_section .banner_video {
+    height: 600px;
+  }
+
+  .join_us_btn a {
+    font-size: 20px;
+    padding: 14px 30px;
+  }
+
+  .dlfstrips.anmsmvs img {
+    margin: auto 10vh;
+  }
+}
+
+@media (max-width: 992px) {
+  .video_banner_section .banner_video {
+    height: 500px;
+  }
+
+  .join_us_btn a {
+    font-size: 18px;
+    padding: 12px 28px;
+  }
+
+  .video_banner_section .join_us_btn {
+    bottom: 30px;
+  }
+
+  .dlfstrips.anmsmvs img {
+    margin: auto 8vh;
+    animation-duration: 22s; /* slower for smaller screens */
+  }
+}
+
+@media (max-width: 768px) {
+  .video_banner_section .banner_video {
+    height: 400px;
+  }
+
+  .join_us_btn a {
+    font-size: 16px;
+    padding: 10px 24px;
+    border-radius: 40px;
+  }
+
+  .video_banner_section .join_us_btn {
+    bottom: 25px;
+  }
+
+  .dlfstrips.anmsmvs img {
+    margin: auto 6vh;
+  }
+}
+
+@media (max-width: 576px) {
+  .video_banner_section .banner_video {
+    height: 300px;
+  }
+
+  .join_us_btn a {
+    font-size: 14px;
+    padding: 8px 20px;
+  }
+
+  .video_banner_section .join_us_btn {
+    bottom: 20px;
+  }
+
+  .dlfstrips.anmsmvs img {
+    margin: auto 4vh;
+    animation-duration: 25s;
+  }
+}
+
+@media (max-width: 400px) {
+  .video_banner_section .banner_video {
+    height: 250px;
+  }
+
+  .join_us_btn a {
+    font-size: 12px;
+    padding: 7px 16px;
+  }
+
+  .dlfstrips.anmsmvs img {
+    margin: auto 3vh;
+  }
+}

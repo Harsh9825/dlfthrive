@@ -1,0 +1,110 @@
+.guru-landing {
+    width: 100%;
+    height: 892px;
+    background: url('../../assets/images/DLF-Thrive-Landing-Page-Delhi-1A.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    padding-top: 20vh !important;
+}
+
+
+/* #cmp{
+    width: 100%;
+}
+#no-emp{
+     width: calc(50% - 10px);
+    padding: 1.5vh 0;
+} */
+.accept {
+    text-align: left;
+    color: white;
+    margin-right: 92px;
+    position: relative;
+}
+
+.accept label {
+    display: inline;
+    position: relative;
+    padding-inline-start: 12px;
+    margin: 0;
+    line-height: 1.3;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.guru-landing .custom_rows .inpur_groups input,
+.guru-landing .custom_rows .inpur_groups select,
+.guru-landing .custom_rows .inpur_groups textarea {
+    font-size: 16px;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    border-radius: 8px;
+    padding: 0 14px;
+    transition: border 0.15s, box-shadow 0.15s;
+    background: #FFF;
+    color: rgb(0 0 0 / 70%);
+    width: 100%;
+    height: 43px;
+    margin: 0;
+}
+
+.guru-landing .custom_rows .inpur_groups textarea {
+    height: 10vh;
+}
+
+.guru-landing .custom_rows .inpur_groups {
+    width: 48%;
+    padding: 0 0 1.4vh;
+}
+
+.guru-landing .custom_rows .inpur_groups.full {
+    width: 100%;
+}
+
+.guru-landing .custom_rows .inpur_groups label {
+    font-weight: 700;
+    display: block;
+    margin-bottom: 15px;
+    line-height: 19px;
+    color: #FFf;
+    font-size: 2vh;
+    font-family: 'Century Gothic';
+    margin-bottom: 1vh;
+}
+
+.guru-landing .guru-form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: right;
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+.guru-landing .custom_rows {
+    width: 50%;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 7vh;
+    margin: 24px 0;
+    justify-content: space-between;
+}
+
+.form_btns {
+    width: 100%;
+    padding: 5px 0 0 0;
+    margin-top: 10px;
+}
+
+.form_btns button {
+    padding: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    background: #000 !important;
+    display: block;
+    width: 100%;
+    border-radius: 19px !important;
+    height: 6vh !important;
+    font-size: 2.5vh !important;
+    color: #FFF;
+    border: none;
+}

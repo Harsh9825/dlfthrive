@@ -1,0 +1,151 @@
+.services_section_club {
+    padding: 15vh 0;
+    background: #0d0d0d;
+}
+
+.services_section_club .services_container_club {
+    width: 80%;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+.services_section_club .services_container_club .title_wrap_club {
+    padding: 0 0 6vh 11vw;
+    position: relative;
+}
+
+.services_section_club .services_container_club .title_wrap_club:after {
+    content: "";
+    position: absolute;
+    top: 1vh;
+    left: 0;
+    right: 15vw;
+    width: 88vh;
+    height: 29vh;
+    background: url('../../assets/images/three-whtlines.png');
+    background-size: 100%;
+    background-repeat: no-repeat;
+    z-index: 1;
+    right: 0;
+    margin: 0;
+}
+
+.services_section_club .services_container_club .title_wrap_club h4 {
+    color: #fff;
+    text-transform: uppercase;
+    text-align: right;
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    line-height: 45px;
+    letter-spacing: 0px;
+}
+
+.services_section_club .services_container_club .title_wrap_club h2 {
+    text-transform: uppercase;
+    font-family: 'Century Gothic';
+    font-weight: 600;
+    font-size: 5.2vw;
+    line-height: 5.2vw;
+    color: #fff;
+    position: relative;
+    z-index: 2;
+    text-align: right;
+
+}
+
+.services_section_club .services_container_club .title_wrap_club h2 span {
+    color: #fff;
+    padding-left: 22vw;
+}
+
+.services_section_club .slide_items_club {
+    position: relative;
+}
+
+.services_section_club .slide_items_club:after {
+    position: absolute;
+    content: "";
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: #ff49c5bd;;
+    left: 0;
+    transition: all ease 0.5s;
+}
+
+.services_section_club .slide_items_club:hover:after {
+    background: transparent;
+}
+
+.services_section_club .slide_items_club p {
+    font-weight: 900;
+    text-align: left;
+    bottom: 0;
+    min-height: 22vh;
+    padding: 2vh;
+    text-shadow: -1px 1px 1px black;
+    -webkit-text-stroke: #000;
+    position: absolute;
+    z-index: 5;
+    font-size: 26px;
+    font-family: 'Century Gothic';
+    text-transform: uppercase;
+    line-height: 31px;
+    color: #fff;
+}
+
+.services_section_club .owl-nav {
+    position: relative;
+    top: -21vw;
+    margin-top: 10px;
+}
+
+
+.services_section_club .slick-arrow {
+    margin: 5px;
+    display: inline-block;
+    cursor: pointer;
+    border-radius: 3px;
+    background: #fff;
+    color: #000;
+    width: 6vh;
+    display: inline-block;
+    height: 6vh;
+    line-height: 4vh; 
+    font-family: system-ui;
+    border-radius: 100%;
+    overflow: hidden;
+    font-size: 0;
+    z-index: 99;
+}
+
+.services_section_club .slick-prev {
+    float: left;
+}
+
+.services_section_club .slick-next {
+    float: right;
+}
+
+.services_section_club .slick-prev:before {
+    content: '‹';
+    font-size: 3vw;
+    color: #000;
+    font-family: system-ui;
+    position: relative;
+    top: -8px;
+}
+.services_section_club .slick-next:before {
+    content: '›';
+    font-size: 3vw;
+    color: #000;
+    font-family: system-ui;
+    position: relative;
+    top: -8px;
+}
+.services_section_club .slick-slide {
+    padding: 0 15px;
+}

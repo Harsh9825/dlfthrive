@@ -1,0 +1,403 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.footer {
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10vh 0;
+}
+
+.top_ft h2 {
+    font-family: 'Century Gothic';
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 20vh;
+    display: inline-flex;
+    line-height: 18vh;
+    align-items: flex-end;
+    margin: 0 0 40px;
+    color: #000;
+    position: relative;
+}
+
+.top_ft {
+    padding: 0px 11vw 6vh;
+}
+
+.top_ft h2 span {
+    font-weight: 100;
+    font-size: 5vh;
+    position: relative;
+    top: initial;
+    line-height: initial;
+    height: auto;
+    margin: auto 0 0;
+}
+
+.top_ft h2:after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: auto;
+    right: 0;
+    width: 79vh;
+    height: 25.0vh;
+    background: url('https://dlfthrive.com/wp-content/newimages/three-lines.png');
+    background: url('../../assets/images/three-lines.png');
+    z-index: 1;
+    background-size: cover;
+}
+
+.footer .bottom_ft {
+    width: 100%;
+
+}
+
+.footer .bottom_ft .readythrive-on .btn-footer {
+    display: inline-block;
+    background: #6b989f;
+    color: #fff;
+    padding: 2vh 8vh;
+    border-radius: 4vh;
+    font-size: 4vh;
+    font-weight: 600;
+    line-height: 14px;
+    letter-spacing: 0px;
+}
+
+.footer .bottom_ft .readythrive-on {
+    text-align: center;
+}
+
+.footer .bottom_ft .rch-optns {
+    padding-top: 7vh;
+}
+
+.footer .rch-optns ul {
+    margin: 0;
+    padding: 0;
+}
+
+.footer .rch-optns ul li {
+    display: inline-block;
+    margin: auto;
+    width: 28%;
+}
+
+.footer .rch-optns ul li .sochnd {
+    display: inline-flex;
+}
+
+.footer .rch-optns ul li .sochnd img {
+    width: 2.5vh;
+    margin: auto 2vh;
+}
+
+.footer .rch-optns ul li .sochnd .icn-sts {
+    display: inline-block;
+    margin: auto 6vh;
+}
+
+.footer .rch-optns ul li .sochnd .icn-sts a {
+    line-height: 3vh;
+    font-size: 2.5vh;
+    font-family: "Roboto", sans-serif;
+}
+
+
+.app-dnldsopns {
+    padding: 7vh 0 13vh;
+    width: 100%;
+    text-align: center;
+}
+
+.app-dnldsopns .hds {
+    font-family: 'Century Gothic';
+    font-weight: 600;
+    font-size: 5vh;
+    margin-bottom: 6vh;
+    text-align: center;
+    line-height: 25px;
+    letter-spacing: 0px;
+}
+
+.app-dnldsopns ul li {
+    display: inline-block;
+    margin: auto 6vh;
+}
+
+.app-dnldsopns ul li a {
+    display: inline-flex;
+}
+
+.app-dnldsopns ul li a img {
+    width: 8vh;
+    margin: auto 2vh;
+}
+
+.app-dnldsopns ul li a p {
+    margin: auto;
+    font-family: 'Century Gothic';
+    font-weight: 600;
+    font-size: 2.5vh;
+    line-height: 20px;
+    text-align: center;
+}
+
+.app-dnldsopns ul li a p span {
+    text-align: left;
+    font-size: 1.8vw;
+    line-height: 1.8vw;
+}
+
+.sochnd {
+    display: inline-flex;
+}
+
+.sochnd .icn-sts {
+    display: inline-block;
+    margin: auto 6vh;
+}
+
+.sochnd .icn-sts a {
+    line-height: 3vh;
+    font-size: 2.5vh;
+    font-family: "Roboto", sans-serif;
+}
+
+/* ---------------- Responsive Footer Styles ---------------- */
+
+/* Large tablets / small laptops */
+@media (max-width: 1200px) {
+  .top_ft h2 {
+    font-size: 14vh;
+    line-height: 13vh;
+  }
+
+  .top_ft h2 span {
+    font-size: 4vh;
+  }
+
+  .top_ft h2:after {
+    width: 60vh;
+    height: 18vh;
+  }
+
+  .footer .bottom_ft .readythrive-on .btn-footer {
+    font-size: 3.5vh;
+    padding: 1.8vh 6vh;
+  }
+
+  .footer .rch-optns ul li {
+    width: 32%;
+  }
+
+  .app-dnldsopns .hds {
+    font-size: 4vh;
+  }
+
+  .app-dnldsopns ul li a img {
+    width: 7vh;
+  }
+}
+
+/* Tablets (portrait and small landscape) */
+@media (max-width: 992px) {
+  .footer {
+    padding: 8vh 0;
+  }
+
+  .top_ft {
+    padding: 0 6vw 4vh;
+    text-align: center;
+  }
+
+  .top_ft h2 {
+    font-size: 10vh;
+    line-height: 10vh;
+    justify-content: center;
+  }
+
+  .top_ft h2 span {
+    font-size: 3vh;
+    display: block;
+  }
+
+  .top_ft h2:after {
+    display: none;
+  }
+
+  .footer .bottom_ft .readythrive-on {
+    text-align: center;
+  }
+
+  .footer .bottom_ft .readythrive-on .btn-footer {
+    font-size: 3vh;
+    padding: 1.5vh 5vh;
+  }
+
+  .footer .rch-optns ul {
+    text-align: center;
+  }
+
+  .footer .rch-optns ul li {
+    width: 45%;
+    display: inline-block;
+    margin-bottom: 3vh;
+  }
+
+  .footer .rch-optns ul li .sochnd img {
+    width: 3vh;
+    margin: auto 1.5vh;
+  }
+
+  .footer .rch-optns ul li .sochnd .icn-sts a {
+    font-size: 2.2vh;
+  }
+
+  .app-dnldsopns {
+    padding: 5vh 0 10vh;
+  }
+
+  .app-dnldsopns .hds {
+    font-size: 3.5vh;
+    margin-bottom: 4vh;
+  }
+
+  .app-dnldsopns ul li {
+    margin: auto 3vh;
+  }
+
+  .app-dnldsopns ul li a img {
+    width: 6vh;
+  }
+
+  .app-dnldsopns ul li a p {
+    font-size: 2.2vh;
+  }
+
+  .app-dnldsopns ul li a p span {
+    font-size: 1.6vh;
+    line-height: 2vh;
+  }
+}
+
+/* Mobile (≤768px) */
+@media (max-width: 768px) {
+  .footer {
+    padding: 6vh 0;
+  }
+
+  .top_ft {
+    padding: 0 4vw 3vh;
+    text-align: center;
+  }
+
+  .top_ft h2 {
+    font-size: 8vh;
+    line-height: 8vh;
+    display: block;
+  }
+
+  .top_ft h2 span {
+    display: block;
+    font-size: 2.5vh;
+  }
+
+  .footer .bottom_ft .readythrive-on .btn-footer {
+    font-size: 2.5vh;
+    padding: 1.5vh 4vh;
+  }
+
+  .footer .rch-optns ul li {
+    width: 100%;
+    display: block;
+    margin-bottom: 3vh;
+    text-align: center;
+  }
+
+  .footer .rch-optns ul li .sochnd img {
+    width: 3vh;
+    margin: auto 1vh;
+  }
+
+  .footer .rch-optns ul li .sochnd .icn-sts a {
+    font-size: 2.2vh;
+  }
+
+  .app-dnldsopns {
+    padding: 5vh 0 7vh;
+  }
+
+  .app-dnldsopns .hds {
+    font-size: 3vh;
+  }
+
+  .app-dnldsopns ul {
+    padding: 0;
+  }
+
+  .app-dnldsopns ul li {
+    display: block;
+    margin: 3vh auto;
+  }
+
+  .app-dnldsopns ul li a img {
+    width: 7vh;
+  }
+
+  .app-dnldsopns ul li a p {
+    font-size: 2vh;
+  }
+
+  .app-dnldsopns ul li a p span {
+    font-size: 1.8vh;
+  }
+}
+
+/* Small Mobile (≤480px) */
+@media (max-width: 480px) {
+  .footer {
+    padding: 5vh 0;
+  }
+
+  .top_ft h2 {
+    font-size: 7vh;
+    line-height: 7vh;
+  }
+
+  .top_ft h2 span {
+    font-size: 2.2vh;
+  }
+
+  .footer .bottom_ft .readythrive-on .btn-footer {
+    font-size: 2.2vh;
+    padding: 1vh 3vh;
+  }
+
+  .footer .rch-optns ul li .sochnd img {
+    width: 2.5vh;
+  }
+
+  .footer .rch-optns ul li .sochnd .icn-sts a {
+    font-size: 2vh;
+  }
+
+  .app-dnldsopns .hds {
+    font-size: 2.8vh;
+  }
+
+  .app-dnldsopns ul li a img {
+    width: 6vh;
+  }
+
+  .app-dnldsopns ul li a p {
+    font-size: 1.8vh;
+  }
+
+  .app-dnldsopns ul li a p span {
+    font-size: 1.6vh;
+  }
+}

@@ -1,0 +1,289 @@
+/* Tabs */
+.hubs_section {
+  padding: 15vh 0 0 0;
+  background: #0d0d0d;
+  position: relative;
+}
+
+.hubs_section .tab {
+  overflow: hidden;
+  height: 84vh;
+}
+
+.hubs_section .title_wrap {
+  padding: 0 15vw 9vh;
+  position: relative;
+}
+
+.hubs_section .title_wrap:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  background: url('../../assets/images/three-whtlines.png');
+  background-size: 100%;
+  background-repeat: no-repeat;
+  z-index: 1;
+  margin: auto;
+  width: 55vw;
+  top: -6vw;
+  height: 17.4vw;
+  right: 26vw;
+}
+
+.hubs_section h2 {
+  text-align: left;
+  text-transform: uppercase;
+  font-family: 'Century Gothic';
+  font-weight: 600;
+  font-size: 5.2vw;
+  line-height: 5.2vw;
+  color: #FFF;
+  position: relative;
+  z-index: 2;
+}
+
+#tab-nav:after {
+  content: "";
+  position: absolute;
+  top: 7vh;
+  left: 0;
+  right: 0;
+  width: 1vh;
+  height: 10vh;
+  border-left: 1px solid;
+  margin: auto;
+}
+
+#tab-nav li h4 {
+  font-size: 3vh;
+  font-family: 'Century Gothic';
+  margin: 0 0 1vh;
+  line-height: 4vh;
+  font-weight: 400;
+}
+
+#tab-nav li.active h4 {
+  font-weight: 600;
+}
+
+#tab-nav {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  color: #fff;
+  background: #0009;
+  padding: 2.5vh 5vh;
+}
+
+
+
+#tab-nav li {
+  display: inline-block;
+  margin: auto;
+  text-align: center;
+  width: 48%;
+}
+
+#tab-nav li a,
+#tab-nav li p,
+#tab-nav li h4 {
+  color: #fff;
+  text-transform: uppercase;
+}
+
+
+ul#tab-nav li p {
+  font-size: 20px;
+  line-height: 1.4;
+  font-family: 'Century Gothic';
+  margin-top: 10px;
+  margin-bottom: 2vh;
+}
+
+ul#tab-nav li p,
+ul#tab-nav li a {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0px;
+}
+
+/* Base remains same as your original code */
+
+/* Large Tablets (≤1200px) */
+@media (max-width: 1200px) {
+  .hubs_section {
+    padding: 10vh 0 0 0;
+  }
+
+  .hubs_section .title_wrap {
+    padding: 0 10vw 7vh;
+  }
+
+  .hubs_section h2 {
+    font-size: 4.2vw;
+    line-height: 4.4vw;
+  }
+
+  .hubs_section .title_wrap:after {
+    width: 50vw;
+    height: 15vw;
+    top: -5vw;
+    right: 20vw;
+  }
+
+  #tab-nav li h4 {
+    font-size: 2.5vh;
+  }
+
+  ul#tab-nav li p {
+    font-size: 1.9vh;
+  }
+
+  #tab-nav {
+    padding: 2vh 4vh;
+  }
+}
+
+/* Tablets (≤992px) */
+@media (max-width: 992px) {
+  .hubs_section {
+    padding: 8vh 0 0 0;
+  }
+
+  .hubs_section .tab {
+    height: 70vh;
+  }
+
+  .hubs_section .title_wrap {
+    padding: 0 8vw 6vh;
+  }
+
+  .hubs_section h2 {
+    font-size: 4.0vw;
+    line-height: 4.0vw;
+  }
+
+  .hubs_section .title_wrap:after {
+    width: 45vw;
+    height: 14vw;
+    top: -4vw;
+    right: 18vw;
+  }
+
+  #tab-nav {
+    padding: 2vh 3vh;
+  }
+
+  #tab-nav li {
+    width: 45%;
+  }
+
+  #tab-nav li h4 {
+    font-size: 2.2vh;
+    line-height: 2.6vh;
+  }
+
+  ul#tab-nav li p {
+    font-size: 1.8vh;
+    line-height: 2.4vh;
+  }
+  ul#tab-nav li p,
+ul#tab-nav li a {
+  font-size: 1.8vh;
+  line-height: 2.3vh;
+}
+}
+
+/* Mobile Landscape / Small Tablets (≤768px) */
+@media (max-width: 768px) {
+  .hubs_section {
+    padding: 6vh 0 0 0;
+  }
+
+  .hubs_section .tab {
+    height: 60vh;
+  }
+
+  .hubs_section .title_wrap {
+    padding: 0 6vw 5vh;
+  }
+
+  .hubs_section h2 {
+    font-size: 3.5vw;
+    line-height: 3.5vw;
+  }
+
+  .hubs_section .title_wrap:after {
+    width: 50vw;
+    height: 14vw;
+    top: -3vw;
+    right: 12vw;
+  }
+
+  #tab-nav {
+    padding: 1.5vh 2vh;
+  }
+
+  #tab-nav li {
+    width: 48%;
+    margin: 1vh 0;
+  }
+
+  #tab-nav li h4 {
+    font-size: 2vh;
+  }
+
+  ul#tab-nav li p {
+    font-size: 1.6vh;
+  }
+}
+
+/* Small Mobile (≤480px) */
+@media (max-width: 480px) {
+  .hubs_section {
+    padding: 5vh 0 0 0;
+  }
+
+  .hubs_section .tab {
+    height: 55vh;
+  }
+
+  .hubs_section .title_wrap {
+    padding: 0 4vw 4vh;
+  }
+
+   .hubs_section h2 {
+    font-size: 2.8vw;
+    line-height: 2.8vw;
+  }
+
+  .hubs_section .title_wrap:after {
+    width: 60vw;
+    height: 15vw;
+    top: -3vw;
+    right: 10vw;
+  }
+
+  #tab-nav {
+    padding: 1.5vh 2vh;
+  }
+
+  #tab-nav li {
+    width: 48%;
+    margin: 1vh 0;
+  }
+
+  #tab-nav li h4 {
+    font-size: 1.8vh;
+    line-height: 2.2vh;
+  }
+
+  ul#tab-nav li p {
+    font-size: 1.4vh;
+    line-height: 2vh;
+  }
+}

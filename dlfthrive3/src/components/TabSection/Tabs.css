@@ -1,0 +1,121 @@
+/* Tabs */
+.tabs {
+  width: 100%;
+  display: block;
+  position: relative;
+}
+
+.tabs ul#tabs-nav {
+  position: absolute;
+  bottom: 26px;
+  width: 100%;
+  left: 0;
+  right: 0;
+  margin: auto;
+  display: flex;
+  padding: 0 10vh;
+  list-style: none;
+}
+
+#tabs-content {
+  width: 100%;
+}
+
+#tabs-nav li {
+  margin: auto 4vh;
+  color: #fff;
+  padding: 1.5vw;
+
+}
+
+ul#tabs-nav li.active {
+  background: #FFF;
+}
+
+
+#tabs-nav li a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.tab-content {
+  background-color: #fff;
+}
+
+ul#tabs-nav li h4 {
+  font-size: 1.8vw;
+  line-height: 1.8vw;
+  min-height: 4.5vw;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+ul#tabs-nav li p {
+  font-size: 2.35vh;
+  line-height: 3vh;
+  font-weight: 400;
+}
+
+ul#tabs-nav li a {
+  display: block;
+}
+
+ul#tabs-nav li.active a h4,
+ul#tabs-nav li.active a p {
+  color: #000;
+}
+
+.tab-img{
+  width: 100% !important;
+}
+
+/* Responsive Breakpoints */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .about-thrive-section .tabs ul#tabs-nav {
+    gap: 20px;
+  }
+  .about-thrive-section #tabs-nav li {
+    flex: 1 1 calc(50% - 20px);
+    padding: 30px 20px;
+  }
+  .about-thrive-section #tabs-nav li h4 {
+    font-size: 3vw;
+  }
+  .about-thrive-section #tabs-nav li p {
+    font-size: 2vw;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .about-thrive-section #tabs-nav li {
+    flex: 1 1 100%;
+    margin: 0 auto;
+    max-width: 90%;
+    padding: 25px 15px;
+  }
+  .about-thrive-section #tabs-nav li h4 {
+    font-size: 5vw;
+  }
+  .about-thrive-section #tabs-nav li p {
+    font-size: 3.5vw;
+  }
+  .about-thrive-section .about-thrive-section {
+    padding: 60px 0 20px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .about-thrive-section #tabs-nav li {
+    padding: 20px 12px;
+  }
+  .about-thrive-section #tabs-nav li h4 {
+    font-size: 6vw;
+  }
+  .about-thrive-section #tabs-nav li p {
+    font-size: 4vw;
+  }
+}

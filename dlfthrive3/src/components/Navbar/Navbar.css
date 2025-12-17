@@ -1,0 +1,234 @@
+.header_section {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 0 26px;
+    z-index: 999;
+    height: 98px;
+    border-bottom: 2px solid #000;
+    background: rgb(0 0 0 / 24%);
+    transition: all 0.4s ease;
+}
+header.header_section.sticky {
+    height: 69px;
+    background: #000;
+}
+
+.header_section .navbar {
+    width: 81%;
+}
+
+.header_section .navbar ul li {
+    display: inline-block;
+    margin: 10px 0;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.header_section .navbar ul li:first-child {
+    padding-left: 0;
+}
+
+.header_section .navbar a {
+    color: white;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 14px;
+    letter-spacing: 0px;
+    line-height: 1.5em;
+
+}
+
+.header_section .logo {
+    width: 19%;
+    text-align: right;
+}
+
+.header_section .logo img {
+    padding: 0 15px;
+}
+
+
+.header_section .navbar li {
+    position: relative;
+}
+/* ------------- */
+#fb{
+    position: relative;
+
+}
+.business{
+    height: 150px;
+    width: 250px;
+    position: absolute;
+    top: 20px;
+
+} 
+
+/* vs css */
+
+.menu-item {
+  position: relative;
+}
+
+.business {
+  display: none;
+  position: absolute;
+  background: #000000a3;
+  padding: 10px 15px;
+  border-radius: 4px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  z-index: 100;
+  top: 100%;
+  left: 0;
+  list-style: none;
+}
+
+.business ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.business ul li {
+  margin: 5px 0;
+   color:green;
+}
+
+.business ul li a {
+  text-decoration: none;
+  color:green;
+} 
+
+.menu-item:hover .business {
+  display: block;
+} 
+
+/* ------------ */
+
+.menu-item a#fb {
+  cursor: pointer;
+}
+
+.business {
+    border-top: 2px solid #FFF;
+    height: auto;
+}
+
+.business li {
+    display: block !important;
+    padding: 5px 15px !important;
+}
+
+.header_section .navbar ul li {
+    display: inline-block;
+    margin: 0;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-bottom: 24px;
+    padding-top: 24px;
+}
+
+
+/* ========================= */
+/* 📱 Responsive Navbar Menu */
+/* ========================= */
+@media (max-width: 992px) {
+  .header_section {
+    height: auto;
+    padding: 15px 20px;
+    justify-content: space-between;
+    background: rgba(0, 0, 0, 0.95);
+  }
+
+  .header_section .logo {
+    width: auto;
+    order: 1;
+  }
+
+  .navbar {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.95);
+    position: absolute;
+    top: 98px;
+    left: 0;
+    padding: 20px;
+    z-index: 100;
+  }
+
+  .navbar.active {
+    display: flex;
+  }
+
+  .navbar-menu {
+    flex-direction: column;
+    width: 100%;
+    text-align: left;
+    padding: 0;
+  }
+
+  .navbar-menu li {
+    display: block;
+    margin: 12px 0;
+  }
+
+  /* ✅ For Business dropdown on mobile */
+  .business {
+    display: none;
+    padding-left: 15px;
+    background: none;
+  }
+
+  .menu-item.open .business {
+    display: block;
+  }
+
+  /* ✅ Burger Icon */
+  .burger {
+    display: block;
+    width: 30px;
+    height: 22px;
+    cursor: pointer;
+    position: relative;
+    z-index: 2000;
+    order: 2;
+  }
+
+  .burger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: white;
+    margin-bottom: 5px;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+  }
+
+  .burger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 6px);
+  }
+
+  .burger.active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .burger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -6px);
+  }
+}
+
+@media (max-width: 480px) {
+  .header_section .navbar ul li a {
+    font-size: 14px;
+  }
+
+  .logo img {
+    width: 120px;
+  }
+}

@@ -1,0 +1,171 @@
+.welless_zone_section {
+    position: relative;
+    overflow: visible;
+    padding-top: 45px;
+    width: 100%;
+    padding: 12vh 6.5vw 0;
+    padding-bottom: 16vh !important;
+    z-index: 9;
+}
+
+.welless_zone_section .welless_inside {
+    padding-top: 45px;
+    position: relative;
+    width: 100%;
+}
+
+.welless_zone_section .welless_inside:before {
+    content: "";
+    position: absolute;
+    top: 11vh;
+    left: 0;
+    width: 60vh;
+    height: 19vh;
+    background: url('../../assets/images/three-lines.png');
+    z-index: 2;
+    background-size: cover;
+}
+
+.welless_zone_section .title_wrap {
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+.welless_zone_section .title_wrap .title {
+    text-align: right;
+    text-transform: uppercase;
+    font-family: 'Century Gothic';
+    font-weight: 600;
+    font-size: 5vw;
+    line-height: 5vw;
+}
+
+.welless_zone_section .title_wrap .title span {
+    color: #7ca5ab;
+}
+
+.welless_zone_section .zones_slider_wrap {
+    width: 1000px;
+    margin: auto;
+    position: relative;
+    max-width: 100%;
+}
+
+.welless_zone_section .zones_slider_wrap p {
+    height: 55px;
+    background: black;
+    color: white;
+    font-weight: 300;
+    font-family: "Lato", sans-serif;
+    font-size: 18px;
+    position: relative;
+    line-height: 55px;
+    padding: 0 32px;
+}
+
+.welless_zone_section .zones_slider_wrap .slick-dots {
+    position: absolute;
+    bottom: -7vh;
+    right: 0vh;
+    left: 0;
+    margin: auto;
+    background: #000;
+    padding: 1.2vh 2vh;
+    border-radius: 3vh;
+    width: 226px;
+}
+
+.welless_zone_section .zones_slider_wrap .slick-dots li {
+    padding: 0;
+    margin: 0;
+    width: auto;
+    height: auto;
+}
+
+.welless_zone_section .zones_slider_wrap .slick-dots li button {
+    width: 8px;
+    height: 8px;
+    background: #1e1e1e;
+    margin: 4px;
+    border-radius: 15px;
+    border: none;
+}
+
+.welless_zone_section .zones_slider_wrap .slick-dots li button:before {
+    display: none;
+}
+
+.welless_zone_section .zones_slider_wrap .slick-dots li.slick-active button {
+    background: #FFF;
+    width: 37px;
+    height: 9px;
+}
+
+
+.welless_zone_section .zones_slider_wrap .slick-next,
+.welless_zone_section .zones_slider_wrap .slick-prev {
+    position: absolute;
+    cursor: pointer;
+    z-index: 110;
+    width: 45px;
+    height: 45px;
+    background: url('../../assets/images/black-skin-2.png') black;
+    background-clip: padding-box;
+    background-position: -92px -29px;
+    border: solid 3px rgb(255, 255, 255);
+    border-color: rgba(255, 255, 255, 0.4);
+    top: 50%;
+    left: 30px;
+    margin-top: -22px;
+    border-radius: 90px;
+    opacity: 0;
+}
+
+.welless_zone_section .zones_slider_wrap .slick-prev:before,
+.welless_zone_section .zones_slider_wrap .slick-next:before {
+    display: none;
+}
+
+.welless_zone_section .zones_slider_wrap .slick-next {
+    right: 30px;
+    left: auto;
+    background-position: -89px -106px;
+}
+
+.welless_zone_section .zones_slider_wrap:hover .slick-next,
+.welless_zone_section .zones_slider_wrap:hover .slick-prev {
+    opacity: 1;
+}
+
+
+.ms-skin-black-2 .ms-nav-next,
+.ms-skin-black-2 .ms-nav-prev {}
+
+
+/* 
+.zone_wrapper .cm-zone {
+    text-align: right;
+    text-transform: uppercase;
+    font-family: 'Century Gothic';
+    font-weight: 600;
+    font-size: 5vw;
+    line-height: 5vw;
+    position: relative;
+    right: 300px;
+}
+
+.well-zones .cm-hdwbs span {
+    color: #7ca5ab;
+}
+
+.zone_wrapper .cm-zone:before {
+    content: "";
+    position: absolute;
+    top: 8vh;
+    left: 50vh;
+    width: 60vh;
+    height: 19vh;
+    background: url('../../assets/images/three-lines.png');
+    z-index: 2;
+    background-size: cover;
+} */

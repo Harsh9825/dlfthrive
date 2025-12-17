@@ -1,0 +1,62 @@
+.policy {
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.policy h1 {
+    color: white;
+    text-align: center;
+    font-size: 70px;
+    margin-top: 0;
+}
+
+
+.policy-content {
+    font-family: 'Roboto';
+    width: 80%;
+    margin: auto;
+    padding: 50px 0;
+}
+.policy-content h1{
+    text-align: left; 
+    font-size: 18px;
+    margin-bottom: 22px;
+    font-weight: 600;
+    font-weight: 400;
+}
+
+.policy-content h2{
+    text-align: left; 
+    font-size: 18px;
+    margin-top: 22px;
+    margin-bottom: 22px;
+    font-weight: 400;
+}
+
+.policy-content p {
+    font-weight: 400; 
+    text-align: left;
+    line-height: 1.4;
+}
+.policy-content ul {
+    font-weight: 400; 
+    text-align: left;
+}
+
+.policy-content li{
+    font-weight: 400; 
+    text-align: left;
+    margin-left: 30px; 
+    margin-left: 30px;
+}
+/* .footer .bottom_ft .readythrive-on .btn-footer {
+    display: none;
+}
+
+.top_ft {
+    display: none;
+} */
